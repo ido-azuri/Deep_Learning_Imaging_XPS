@@ -12,3 +12,5 @@ The repository contains:
 -src folder with main code part applied in that study
 
 -saved_model folder that contains the model weighs that was trained on Sand, K2_O2_Cr7, and NaCl datasets to evaluate the validation experiment NaIO4
+
+For more detailed description, please, find comments and explanations in the code.
