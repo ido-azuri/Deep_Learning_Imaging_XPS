@@ -1,1 +1,2 @@
-
+-64_short is for low-resolution
+-256_long is for high-resolution
