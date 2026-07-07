@@ -6,6 +6,9 @@ Fast and Detailed X-ray Photoelectron Spectroscopy Imaging from Low Resolution a
 By:  Tatyana Bendikov, Ayelet Vilan, and Ido Azuri 
 
 The repository contains:
+
 -datasets folder with all datasets created for that work
+
 -src folder with main code part applied in that study
--saved_model folder that contains the model weighs that was train on Sand 
+
+-saved_model folder that contains the model weighs that was trained on Sand, K2_O2_Cr7, and NaCl datasets to evaluate the validation experiment NaIO4
