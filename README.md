@@ -4,3 +4,8 @@ Datasets and Code for the Research of Imaging XPS with Deep Learning for the wor
 Fast and Detailed X-ray Photoelectron Spectroscopy Imaging from Low Resolution and Obscure Images with Deep Learning
 
 By:  Tatyana Bendikov, Ayelet Vilan, and Ido Azuri 
+
+The repository contains:
+-datasets folder with all datasets created for that work
+-src folder with main code part applied in that study
+-saved_model folder that contains the model weighs that was train on Sand 
