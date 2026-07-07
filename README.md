@@ -7,7 +7,7 @@ By:  Tatyana Bendikov, Ayelet Vilan, and Ido Azuri
 
 The repository contains:
 
--datasets folder with all datasets created for that work
+-datasets folder with all datasets created for that work, Sand, K2_O2_Cr7, NaCl and NaIO4 datasets, in a pickle format
 
 -src folder with main code part applied in that study
 
