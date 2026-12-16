@@ -29,6 +29,6 @@ The folder contains also a folder with the metrics calculation.
 For more detailed description, please, find comments and explanations in the code.
 
 Licenses: 
-For code: MIT
-For data and media: CC BY 4.0
+For code: MIT (LICENSE-CODE.md)
+For data and media: CC BY 4.0 (LICENSE-DATA.md)
 
