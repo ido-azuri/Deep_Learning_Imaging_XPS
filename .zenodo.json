@@ -1,6 +1,3 @@
 {
-  "license": [
-    { "id": "mit" },
-    { "id": "cc-by-4.0" }
-  ]
+  "license": "mit"
 }
