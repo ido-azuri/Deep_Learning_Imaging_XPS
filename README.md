@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25285081.svg)](https://doi.org/10.5281/zenodo.25285081)
+
 # Deep_Learning_Imaging_XPS
 Datasets and Code for the Research of Imaging XPS with Deep Learning for the work:
 
