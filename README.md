@@ -11,6 +11,16 @@ The repository contains:
 
 -src folder with main code part applied in that study.
 
+-leave_one_material_out is the folder for cross validation with respect to experiment.
+
 -saved_model folder that contains the model weighs that was trained on Sand, K2_O2_Cr7, and NaCl datasets to evaluate the validation experiment NaIO4.
+
+-naio4_validation_experiment folder is the code for validation experiment evaluation.
+
+-statistical_analysis is the folder with the code for the statistical analysis in that study.
+
+-traditional_methods is the folder contains the code for traditional methods evaluation.
+
+-intensity_analysis folder contains the code for intensity analysis.
 
 For more detailed description, please, find comments and explanations in the code.
