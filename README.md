@@ -9,13 +9,16 @@ The repository contains:
 
 -datasets folder with all datasets created for that work, Sand, K2_O2_Cr7, NaCl and NaIO4 datasets, in a pickle file format.
 
--src folder with main code part applied in that study.
+-src folder with main code part applied in that study. 
+The folder contains also a folder with the metrics calculation.
 
 -leave_one_material_out is the folder for cross validation with respect to experiment.
+The folder contains also folders with the metrics calculation.
 
 -saved_model folder that contains the model weighs that was trained on Sand, K2_O2_Cr7, and NaCl datasets to evaluate the validation experiment NaIO4.
 
 -naio4_validation_experiment folder is the code for validation experiment evaluation.
+The folder contains also a folder with the metrics calculation.
 
 -statistical_analysis is the folder with the code for the statistical analysis in that study.
 
