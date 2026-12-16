@@ -27,3 +27,8 @@ The folder contains also a folder with the metrics calculation.
 -intensity_analysis folder contains the code for intensity analysis.
 
 For more detailed description, please, find comments and explanations in the code.
+
+Licenses: 
+For code: MIT
+For data and media: CC BY 4.0
+
